@@ -23,15 +23,9 @@ TODO: Дізнайтесь довжину рядка message.
 TODO: Виведіть перший та останій символ рядка message.
 */
 
-/*
- * Вихідні дані для прикладів і задач (окремі незалежні набори).
- * Переносьте потрібний набір у код під час заняття.
- */
-// firstName = 'Oleksii'
+// firstName = 'Volodymyr'
 
-// firstName = 'Chelsy'
-
-// lastName = 'Emerald'
+// lastName = 'Pashchenko'
 
 // message = 'This string is 28 chars long'
 
