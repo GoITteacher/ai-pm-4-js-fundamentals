@@ -10,5 +10,3 @@ TODO: Реалізуйте методи для обʼєкта playlist
 TODO: - changeName(title);
 TODO: - updateRating(newRating);
 */
-
-// TODO: Реалізуйте приклади за планом вище та перевірте результат.
