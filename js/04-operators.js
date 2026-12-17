@@ -17,12 +17,43 @@
  * Оператор &&
  */
 
+// ШУКАЄ БРЕХНЮ
+
+// true && 0 && 25 && 'Hello' && false && true;
+
 /*
  * Оператор ||
  */
 
+// false  || false || 0 || null || 25;
+
+//!=========================================
+
+// const isAdult = true;
+// const balance = 1000;
+// const isAdmin = false;
+
+// if ((isAdult && balance > 200) || !isAdmin) {
+//   console.log('Ласкаво просимо');
+// } else if (isAdmin) {
+//   console.log('Hello');
+// }
+
+//!=========================================
 /*
  * Оператор !
  */
 
 // rating = 4.5
+
+//!=========================================
+
+// const balance = 0;
+
+// if(!balance){
+//     console.log('На вашому рахунку 0 гривень')
+// }
+
+// if(!''){
+//     console.log()
+// }
