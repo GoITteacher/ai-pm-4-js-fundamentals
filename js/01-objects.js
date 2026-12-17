@@ -10,10 +10,6 @@
  * - Додавання властивостей
  */
 
-/*
- * Вихідні дані для прикладів і задач (окремі незалежні набори).
- * Переносьте потрібний набір у код під час заняття.
- */
 // courseHTMLTitle = 'HTML Fundamentals'
 
 // courseHTMLDescription = 'Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, fuga!'
@@ -40,5 +36,3 @@
 // }
 
 // key = 'isOnSale'
-
-// TODO: Реалізуйте приклади за планом вище та перевірте результат.
