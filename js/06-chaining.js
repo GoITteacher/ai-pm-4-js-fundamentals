@@ -12,10 +12,6 @@ TODO: Нехай функція getSortedCarsOnSale повертає масив 
 TODO: на розпродажі (властивість onSale, яких true), відсортованих за зростанням ціни.
  */
 
-/*
- * Вихідні дані для прикладів і задач (окремі незалежні набори).
- * Переносьте потрібний набір у код під час заняття.
- */
 // allCars = [
 //   { make: 'Honda', model: 'CR-V', type: 'suv', amount: 14, price: 24045, onSale: true },
 //   { make: 'Honda', model: 'Accord', type: 'sedan', amount: 2, price: 22455, onSale: true },
@@ -28,5 +24,3 @@ TODO: на розпродажі (властивість onSale, яких true), 
 //   { make: 'Ford', model: 'Fusion', type: 'sedan', amount: 13, price: 22120, onSale: true },
 //   { make: 'Ford', model: 'Explorer', type: 'suv', amount: 6, price: 31660, onSale: false },
 // ]
-
-// TODO: Реалізуйте приклади за планом вище та перевірте результат.
