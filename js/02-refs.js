@@ -4,7 +4,9 @@
  * Примітиви і складні типи
  * Посильна рівність (referential equality)
  */
+//!=========================================
 
+//!=========================================
 /*
 TODO: Створіть масив numbers = [1, 2, 3].
 TODO: Створіть та привласніть змінній numbersCopy, значення змінної numbers.
@@ -19,6 +21,51 @@ TODO: Виведіть до консолі обидві ці змінні.
 TODO: Змініть значення змінної num і ще раз виведіть у консоль.
 */
 
-// numbers = [1, 2, 3]
+// let num = 10;
+// let numCopy = num;
 
-// num = 10
+// console.log(num);
+// console.log(numCopy);
+
+// num += 10;
+
+// console.log(num);
+// console.log(numCopy);
+//!=========================================
+
+// const arr1 = [1, 2, 3];
+// const copy = arr1;
+
+// console.log(arr1);
+// console.log(copy);
+
+// arr1[0] = 99;
+
+// console.log(arr1);
+// console.log(copy);
+
+//!=========================================
+
+// const arr = [5, 1, 5, 7, 1];
+
+// arr[3];
+
+// arr[99] = 'Hello world';
+
+// console.log(arr);
+
+//!=========================================
+
+// const arr = [1, 2, 3];
+
+// const copy = arr;
+
+// copy[0] += 10;
+
+// console.log(arr === copy);
+
+//!=========================================
+
+// const arr1 = [1, 2, 3];
+// const arr2 = [1, 2, 3];
+// console.log(arr1 === arr2);

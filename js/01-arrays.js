@@ -8,6 +8,23 @@
  * - Індекс останнього елемента
  */
 
-// courses = ['HTML', 'CSS', 'JS', 'NextJS', 'TypeScript']
+//!=========================================
+// const friends = ['Roman', 'Ruslan', 'Valera', 'Anton'];
 
-// TODO: Створіть масив назв курсів, прочитайте перший і останній елементи, замініть перший курс та визначте довжину масиву.
+// console.log(friends[0]);
+// console.log(friends[2]);
+
+//!=========================================
+
+// friends[3] = 'Max';
+// console.log(friends);
+
+//!=========================================
+
+// const friends = ['Roman', 'Anton', 1, 2, 4, 5];
+// console.log(friends.length);
+
+//!=========================================
+
+// const friends = ['Roman', 'Anton', 1, 2, 4, 'The End'];
+// console.log(friends[friends.length - 1]);
